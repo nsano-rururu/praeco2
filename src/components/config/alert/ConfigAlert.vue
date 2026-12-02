@@ -256,6 +256,7 @@
           || alert.includes('gitter')
           || alert.includes('googlechat')
           || alert.includes('hivealerter')
+          || alert.includes('indexer')
           || alert.includes('iris')
           || alert.includes('jira')
           || alert.includes('lark')

@@ -3845,7 +3845,7 @@ export default {
         || state.alert.alert.includes('gitter')
         || state.alert.alert.includes('googlechat')
         || state.alert.alert.includes('hivealerter')
-        || state.alert.alert.includes('iris')
+        || state.alert.alert.includes('indexer')
         || state.alert.alert.includes('jira')
         || state.alert.alert.includes('lark')
         || state.alert.alert.includes('line')
